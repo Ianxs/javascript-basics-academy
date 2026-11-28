@@ -4,10 +4,10 @@
   "description": "Interactive, gamified W3Schools-style learning platform for JavaScript Basics.",
   "main": "index.html",
   "scripts": {
-    "start": "npx serve . -l 8080",
-    "dev": "npx serve . -l 8080",
-    "dev:backend": ".\\backend\\venv\\Scripts\\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload",
-    "serve": "npx serve . -l 8080"
+    "start": "python frontend_server.py",
+    "dev": "python frontend_server.py",
+    "dev:backend": "python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload",
+    "serve": "python frontend_server.py"
   },
   "keywords": [
     "javascript",

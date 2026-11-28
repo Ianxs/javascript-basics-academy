@@ -1,6 +1,6 @@
-import os
 from pathlib import Path
 from typing import List
+from pydantic import Field
 from pydantic_settings import BaseSettings
 
 # Absolute path to backend directory and .env file
@@ -9,8 +9,8 @@ ENV_PATH = BACKEND_DIR / ".env"
 
 class Settings(BaseSettings):
     PROJECT_NAME: str = "JS Basics Academy API"
-    DATABASE_URL: str = "postgresql://postgres:postgres@localhost:5432/js_basics_academy"
-    SECRET_KEY: str = "supersecret_local_dev_key_change_in_production_12345"
+    DATABASE_URL: str = Field(min_length=1)
+    SECRET_KEY: str = Field(min_length=32)
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60 * 24 * 7  # 7 days
     CORS_ORIGINS: List[str] = [

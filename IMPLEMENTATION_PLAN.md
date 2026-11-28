@@ -1,4 +1,8 @@
-# IMPLEMENTATION PLAN: JavaScript Basics School Website (JS Academy)
+# Historical Implementation Plan: JavaScript Basics School Website (JS Academy)
+
+> **Historical document:** This file records the original frontend implementation plan and is retained for project history. It is not the current setup guide or the complete description of the finished architecture. For accurate installation, usage, architecture, and verification instructions, see [`README.md`](README.md).
+>
+> The completed project now includes a FastAPI/PostgreSQL backend, JWT authentication, synchronized learner progress, a modular frontend, and two additional curriculum topics covering 20 Factory and 20 Singleton pattern variations. During the modular refactor, frontend modules such as `code-runner.js`, `content-renderer.js`, `editor-component.js`, `navigation.js`, and `quiz-engine.js` moved into `js/ui/`; storage and gamification logic moved into dedicated `js/storage/`, `js/services/`, and `js/factories/` modules. References below describe the earlier layout and should be read as historical milestones.
 
 A W3Schools-inspired interactive educational website tailored for teaching foundational JavaScript concepts, featuring real-world analogies, live code execution sandbox ("Try It Yourself"), gamification (XP, streaks, quizzes, badges), and high-contrast responsive presentation UI.
 
