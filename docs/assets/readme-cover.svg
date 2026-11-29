@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+  <title id="title">JavaScript Basics Academy</title>
+  <desc id="desc">A dark technology-themed banner for an interactive JavaScript learning platform with lessons, design patterns, gamification, FastAPI, and PostgreSQL.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d16"/>
+      <stop offset="0.52" stop-color="#111827"/>
+      <stop offset="1" stop-color="#171f30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.48" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="480" rx="28" fill="url(#background)"/>
+  <rect width="1440" height="480" rx="28" fill="url(#grid)"/>
+  <ellipse cx="1160" cy="90" rx="350" ry="280" fill="url(#glow)"/>
+  <path d="M0 476 H1440" stroke="url(#accent)" stroke-width="8"/>
+
+  <g transform="translate(78 70)">
+    <rect width="76" height="76" rx="18" fill="#facc15"/>
+    <text x="38" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="#0b0f19">JS</text>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#38bdf8">INTERACTIVE LEARNING PLATFORM</text>
+
+    <text x="0" y="142" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#f3f4f6">JavaScript Basics</text>
+    <text x="0" y="207" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="url(#accent)">Academy</text>
+    <text x="2" y="250" font-family="Arial, sans-serif" font-size="22" fill="#9ca3af">Learn fundamentals. Explore patterns. Build lasting mastery.</text>
+
+    <g transform="translate(0 288)" font-family="Arial, sans-serif" font-size="15" font-weight="700">
+      <rect width="126" height="42" rx="21" fill="#10283a" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <text x="63" y="27" text-anchor="middle" fill="#7dd3fc">7 TOPICS</text>
+      <rect x="140" width="150" height="42" rx="21" fill="#27234a" stroke="#818cf8" stroke-opacity="0.6"/>
+      <text x="215" y="27" text-anchor="middle" fill="#a5b4fc">40 PATTERNS</text>
+      <rect x="304" width="180" height="42" rx="21" fill="#0d3029" stroke="#10b981" stroke-opacity="0.55"/>
+      <text x="394" y="27" text-anchor="middle" fill="#6ee7b7">FULL-STACK SYNC</text>
+    </g>
+  </g>
+
+  <g transform="translate(820 62)" filter="url(#shadow)">
+    <rect width="540" height="348" rx="22" fill="#090d16" stroke="#334155" stroke-width="2"/>
+    <path d="M0 62 H540" stroke="#1e293b" stroke-width="2"/>
+    <circle cx="30" cy="31" r="7" fill="#ef4444"/>
+    <circle cx="54" cy="31" r="7" fill="#f59e0b"/>
+    <circle cx="78" cy="31" r="7" fill="#10b981"/>
+    <text x="108" y="37" font-family="Consolas, monospace" font-size="16" fill="#94a3b8">academy.js</text>
+
+    <g transform="translate(34 96)" font-family="Consolas, monospace" font-size="18">
+      <text x="0" y="0" fill="#818cf8">const</text>
+      <text x="62" y="0" fill="#f3f4f6">academy</text>
+      <text x="150" y="0" fill="#9ca3af">=</text>
+      <text x="170" y="0" fill="#facc15">createLearningPath</text>
+      <text x="376" y="0" fill="#9ca3af">({</text>
+
+      <text x="26" y="42" fill="#7dd3fc">curriculum:</text>
+      <text x="158" y="42" fill="#6ee7b7">"JavaScript"</text>
+      <text x="282" y="42" fill="#9ca3af">,</text>
+
+      <text x="26" y="84" fill="#7dd3fc">patterns:</text>
+      <text x="140" y="84" fill="#f3f4f6">[</text>
+      <text x="154" y="84" fill="#fbbf24">"Factory"</text>
+      <text x="252" y="84" fill="#9ca3af">,</text>
+      <text x="270" y="84" fill="#c4b5fd">"Singleton"</text>
+      <text x="390" y="84" fill="#f3f4f6">],</text>
+
+      <text x="26" y="126" fill="#7dd3fc">practice:</text>
+      <text x="132" y="126" fill="#f3f4f6">{</text>
+      <text x="150" y="126" fill="#6ee7b7">editor</text>
+      <text x="216" y="126" fill="#9ca3af">,</text>
+      <text x="232" y="126" fill="#6ee7b7">quizzes</text>
+      <text x="308" y="126" fill="#9ca3af">,</text>
+      <text x="324" y="126" fill="#6ee7b7">feedback</text>
+      <text x="412" y="126" fill="#f3f4f6">},</text>
+
+      <text x="26" y="168" fill="#7dd3fc">progress:</text>
+      <text x="132" y="168" fill="#f3f4f6">{</text>
+      <text x="150" y="168" fill="#fbbf24">xp</text>
+      <text x="176" y="168" fill="#9ca3af">,</text>
+      <text x="192" y="168" fill="#f97316">streaks</text>
+      <text x="272" y="168" fill="#9ca3af">,</text>
+      <text x="288" y="168" fill="#a855f7">badges</text>
+      <text x="356" y="168" fill="#f3f4f6">}</text>
+
+      <text x="0" y="190" fill="#9ca3af">});</text>
+    </g>
+
+    <g transform="translate(34 320)" font-family="Arial, sans-serif" font-size="13" font-weight="700">
+      <circle cx="7" cy="-5" r="6" fill="#10b981"/>
+      <text x="22" y="0" fill="#94a3b8">VANILLA JS</text>
+      <text x="146" y="0" fill="#38bdf8">FASTAPI</text>
+      <text x="242" y="0" fill="#818cf8">SQLALCHEMY</text>
+      <text x="370" y="0" fill="#f3f4f6">POSTGRESQL</text>
+    </g>
+  </g>
+</svg>

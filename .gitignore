@@ -17,3 +17,6 @@ backend/.env
 
 # Node
 node_modules/
+
+# Historical local planning notes
+IMPLEMENTATION_PLAN.md
